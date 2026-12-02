@@ -29,5 +29,5 @@ New Era University
 
 ## 📬 You may reach me at
 
-- [Lance Abad](https://www.linkedin.com/in/lance-abad-0a1976453/)
+- LinkedIn: [Lance Abad](https://www.linkedin.com/in/lance-abad-0a1976453/)
 - Email: [abadlance55@gmail.com](mailto:abadlance55@gmail.com)
