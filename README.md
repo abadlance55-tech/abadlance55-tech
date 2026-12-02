@@ -4,9 +4,9 @@
 
 ## 📖 About Me
 
-I am a BS Information Technology student at New Era University in Quezon City. I am currently learning cloud computing, databases, and programming, and hold Oracle certifications in Cloud Infrastructure, AI, and database foundations, along with SQL and Relational Databases 101.
+I'm Lance C. Abad, a BS Information Technology student at New Era University in Quezon City. I am currently learning cloud computing, databases, and programming, and I hold Oracle certifications in Cloud Infrastructure, AI, and Cloud Data Management, along with SQL and Relational Databases 101.
 
-I work with Java and JavaScript, manage data with IBM DB2 Cloud, and use tools like Lucidchart, Jaspersoft Studio, Eclipse, and HTML. I welcome feedback, stay curious about new technologies, and aim to improve a little each day. My goal is to turn what I learn into useful, well-made solutions as I grow into an IT professional. I speak both Filipino and English and enjoy working with others.
+I work with Java and JavaScript, manage data with IBM DB2 Cloud, and use tools like Lucidchart, Jaspersoft Studio, Eclipse, and HTML. I treat every project, big or small, as a chance to grow. I welcome feedback, stay curious about new technologies, and aim to improve a little each day. My goal is to turn what I learn into useful, well-made solutions as I grow into an IT professional. I speak both Filipino and English, and I enjoy working with others to get things done.
 
 ## 🎓 Education
 
